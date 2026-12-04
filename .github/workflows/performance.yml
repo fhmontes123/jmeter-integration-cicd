@@ -1,9 +1,7 @@
 name: JMeter Performance Test
 
 on:
-  push:
-    branches:
-      - master
+  workflow_dispatch:  # Ejecutamos el Workflow manualmente
 
 jobs:
   performance-test:
